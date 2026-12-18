@@ -1,8 +1,15 @@
-# Solace Health Clinics – Statistik und SMS-A/B-Testing
+# 07 · Solace Health Clinics | Statistik und SMS-A/B-Testing
 
 Masterschool-Projekt „Statistical Thinking From EDA to Inference“ · Modul Statistics & A/B Testing · **94 von 100 Punkten**
 
 Die Fallstudie prüft die Qualität von Besuchsdaten aus vier Klinikstandorten, untersucht das 15-Minuten-Wartezeitversprechen von Downtown und bewertet einen geplanten SMS-Test zur Senkung der No-Show-Rate.
+
+![Mittlere Wartezeit von 12,18 Minuten in Downtown und 20,72 Minuten in Riverside](wartezeiten.svg)
+
+**Meine Empfehlung an die Klinikleitung**  
+Downtown erreicht das 15-Minuten-Ziel im Mittel. In Riverside würde ich die Abläufe nach Terminart und Tageszeit untersuchen. Für SMS-Erinnerungen habe ich einen kontrollierten Versuch entworfen. Ob sie Ausfälle reduzieren, muss dieser Versuch erst zeigen.
+
+[Methoden und Entscheidungen](Methodik.md) · [Aggregierte Daten](terminarten.csv) · [Python-Nachrechnung](pruefung.py)
 
 ## Ergebnisse im Überblick
 
@@ -37,6 +44,10 @@ Der überarbeitete Entwurf sieht eine zufällige Zuteilung pro Person innerhalb 
 | [Projektbericht (PDF)](https://drive.google.com/file/d/1PxhIQO6UJZUAAlZv7rKTjSVzNUOiJU5h/view) | Vier Checkpoints mit Rechenwerten, Annahmen und Grenzen der Auswertung. |
 | [Zusammenfassung für die Betriebsleitung (PDF)](https://drive.google.com/file/d/1G9IU4Oo4qIK6HBDuTCc3CwNmsLzvTlZy/view) | Betriebliche Einordnung der Wartezeitbefunde und Empfehlung zum SMS-Test. |
 
+
+## Abgrenzung zur Folgearbeit
+
+Hier untersuche ich statistische Zusammenhänge und plane einen Versuch. Im [Projekt 10 zu Machine Learning](https://github.com/jescojoachimschnebel/jescojoachimschnebel/tree/main/projekte/solace-machine-learning) prüfe ich an separaten Daten, wie gut Modelle Wartezeiten und Ausfälle vorhersagen.
 
 ## Autor
 
